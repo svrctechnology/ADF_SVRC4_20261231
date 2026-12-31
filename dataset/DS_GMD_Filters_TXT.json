@@ -1,0 +1,33 @@
+{
+	"name": "DS_GMD_Filters_TXT",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADF_TO_ADLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "sap/list_of_files",
+				"fileSystem": "sappharma"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "Table_name",
+				"type": "String"
+			},
+			{
+				"name": "Batch_No",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
