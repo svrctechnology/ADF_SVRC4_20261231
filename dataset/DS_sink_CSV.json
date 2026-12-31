@@ -1,0 +1,25 @@
+{
+	"name": "DS_sink_CSV",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADF_TO_ADLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "hello_world.csv",
+				"folderPath": "bronze",
+				"fileSystem": "sappharma"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

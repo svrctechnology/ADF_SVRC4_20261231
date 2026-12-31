@@ -1,0 +1,25 @@
+{
+	"name": "DS_D4_UTIL",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADF_TO_ADLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "Cus1.csv",
+				"folderPath": "sap/until",
+				"fileSystem": "sappharma"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

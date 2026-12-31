@@ -1,0 +1,36 @@
+{
+	"name": "PL_D5_DataBricks",
+	"properties": {
+		"activities": [
+			{
+				"name": "Notebook1",
+				"type": "DatabricksNotebook",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/svrctechnology@gmail.com/02_silver_full_load",
+					"baseParameters": {
+						"catalog": "pharma_catalog",
+						"config_path": "/Volumes/pharma_catalog/bronze/pharma_b4_volume_test1/config/",
+						"batch_id": "1",
+						"tables": "ALL"
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureDatabricks1",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-11T02:04:55Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

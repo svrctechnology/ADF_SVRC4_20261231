@@ -1,0 +1,46 @@
+{
+	"name": "DS_SQL_SRC_CONFIG",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "table_name",
+				"type": "nvarchar"
+			},
+			{
+				"name": "load_type",
+				"type": "nvarchar"
+			},
+			{
+				"name": "primary_keys",
+				"type": "nvarchar"
+			},
+			{
+				"name": "watermark_col",
+				"type": "nvarchar"
+			},
+			{
+				"name": "enabled",
+				"type": "nvarchar"
+			},
+			{
+				"name": "load_order",
+				"type": "nvarchar"
+			},
+			{
+				"name": "columns",
+				"type": "nvarchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "sap_configuration"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
