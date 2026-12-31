@@ -1,0 +1,28 @@
+{
+	"name": "DS_FILE_EXTENSION",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADF_TO_ADLS",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"NON_CSV_FILE": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().NON_CSV_FILE",
+					"type": "Expression"
+				},
+				"folderPath": "sap/list_of_files",
+				"fileSystem": "sappharma"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,24 @@
+{
+	"name": "Event_based_file_arrival",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "P6_Event_GetmetaData",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/sappharma/blobs/sap/list_of_files/",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/75eb22e2-a3c0-4350-b644-c288e72f3831/resourceGroups/rg_svrc/providers/Microsoft.Storage/storageAccounts/adlsbatch4adfpractice",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

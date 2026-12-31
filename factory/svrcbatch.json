@@ -1,0 +1,16 @@
+{
+	"name": "svrcbatch",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "82b36e92-dc66-4d69-8ff0-d633b0a4e4f6",
+		"tenantId": "c1e4e1b3-3da4-4ca9-a5e8-2bab922ad46c"
+	}
+}
